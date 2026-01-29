@@ -1,0 +1,92 @@
+# 🔢 Sum of Integers (1 → n) in TypeScript
+
+This project demonstrates **three different ways** to calculate the sum
+of integers from **1 up to *n*** using **TypeScript**.\
+The purpose is to showcase **different algorithmic approaches**, not to
+over-optimize.
+
+------------------------------------------------------------------------
+
+## 🛠️ Implementations
+
+### 1. Simple Loop
+
+Iterates through each number from `1` to `n` and adds it to the total.
+
+-   ✔️ Easy to read and understand\
+-   ✔️ Reliable\
+-   ⏱️ Time Complexity: **O(n)**
+
+------------------------------------------------------------------------
+
+### 2. Math Formula
+
+Uses the mathematical formula:
+
+n(n + 1) / 2
+
+-   🚀 Most efficient approach\
+-   💡 No iteration required\
+-   ⏱️ Time Complexity: **O(1)**
+
+------------------------------------------------------------------------
+
+### 3. Recursion
+
+A function that repeatedly calls itself until it reaches a base case.
+
+-   🧠 Demonstrates recursion\
+-   ⚠️ Uses additional call stack memory\
+-   ⏱️ Time Complexity: **O(n)**\
+-   📦 Space Complexity: **O(n)**
+
+------------------------------------------------------------------------
+
+## 🚀 How to Run
+
+### Prerequisites
+
+-   Node.js
+-   npm
+
+------------------------------------------------------------------------
+
+### 1. Install TypeScript
+
+``` bash
+npm install -g typescript
+```
+
+------------------------------------------------------------------------
+
+### 2. Compile the TypeScript File
+
+``` bash
+tsc sum.ts
+```
+
+This will generate a `sum.js` file in the project directory.
+
+------------------------------------------------------------------------
+
+### 3. Run the Program
+
+``` bash
+node sum.js
+```
+
+------------------------------------------------------------------------
+
+## ✅ Output
+
+The console will display the results of all three implementations for
+comparison.
+
+------------------------------------------------------------------------
+
+## 📌 Notes
+
+-   This project is intended for **learning and demonstration
+    purposes**.
+-   The mathematical formula is the most efficient method.
+-   Recursive solutions are included for educational value.
